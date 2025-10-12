@@ -1,15 +1,12 @@
 import React from "react";
-import { Image, StyleSheet, Text, View } from "react-native"; // ← Ajoute View et Image
+import { Image, StyleSheet, Text, View } from "react-native";
 
-// Define the props interface for type safety
 interface ProfileCardProps {
   name: string;
   jobTitle: string;
   imageUrl: string;
 }
 
-// The component receives 'props' as an argument.
-// We use destructuring to get the values we need directly.
 const ProfileCard: React.FC<ProfileCardProps> = ({
   name,
   jobTitle,
@@ -32,16 +29,15 @@ const ProfileCard: React.FC<ProfileCardProps> = ({
 
 const styles = StyleSheet.create({
   card: {
-  backgroundColor: "#fff",
-  borderRadius: 16,
-  padding: 20,
-  margin: 16,
-  flexDirection: "row",
-  alignItems: "center",
-  boxShadow: "0px 2px 4px rgba(0, 0, 0, 0.2)",  // Nouvelle méthode
-  elevation: 5,  // Pour Android
-},
-
+    backgroundColor: "#fff",
+    borderRadius: 16,
+    padding: 20,
+    margin: 16,
+    flexDirection: "row",
+    alignItems: "center",
+     boxShadow: "0px 2px 4px rgba(0, 0, 0, 0.2)", 
+    elevation: 5,
+  },
   image: {
     width: 80,
     height: 80,
